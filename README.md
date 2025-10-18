@@ -1,10 +1,15 @@
-# Introduction
-Hi! I'm [Your Name], a student in the Framework-Based Software Design and Development course. 
-I [expect to learn a lot about modern software maintenance practices and how to work with legacy systems].
+# 👋 Hi! I'm Grace Kana
 
-![My Image](image.jpg)  <!-- Link to the uploaded image -->
+I'm a **Software Engineering student** passionate about coding, technology, and innovation.  
+Through this course, I hope to strengthen my skills in **software maintenance, collaboration, and project evolution**.
 
-## GitHub Profile
+- 💻 **Interest:** Embedded systems, FPGA projects, and web development.  
+- 🌱 **Goal:** Learn best practices to manage and improve real-world software efficiently.  
 
-You can view my personalized GitHub profile [here, insert link to your github profile]
+![My Image]![photo Grace Jardin](https://github.com/user-attachments/assets/72e2525b-03e1-46bd-92f7-8412911d04fa)
+
+
+
+## 🔗 GitHub Profile  
+Check out my profile [here](https://github.com/GraceKana).
 
