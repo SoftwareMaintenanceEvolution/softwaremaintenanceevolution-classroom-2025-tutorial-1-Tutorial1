@@ -1,10 +1,6 @@
-# Introduction
-Hi! I'm [Your Name], a student in the Framework-Based Software Design and Development course. 
-I [expect to learn a lot about modern software maintenance practices and how to work with legacy systems].
+# 👋 Hi, I'm Rachel Teoh, with matriks no 22004780
 
-![My Image](image.jpg)  <!-- Link to the uploaded image -->
+🎓 *Software Engineering Student*  
+💡 Passionate about coding, problem-solving, and open-source collaboration.
 
-## GitHub Profile
-
-You can view my personalized GitHub profile [here, insert link to your github profile]
-
+![Profile Image](https://github.com/SoftwareMaintenanceEvolution/tutorial-1-rachelteoh14/blob/profile-upload/rachel_image.jpg?raw=true)
